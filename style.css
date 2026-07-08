@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f2f4f8;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Segoe UI", sans-serif;
+  color: #222;
+}
+
+.app {
+  width: 100%;
+  max-width: 480px;
+  padding: 16px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.header h1 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.progress {
+  text-align: right;
+  font-size: 0.9rem;
+  color: #888;
+  margin-bottom: 12px;
+}
+
+.question-text {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  margin: 0 0 20px;
+  color: #222;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.choice-btn {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 1rem;
+  text-align: left;
+  border: 2px solid #d8dee9;
+  border-radius: 8px;
+  background: #fafbfc;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.choice-btn:hover:not(:disabled) {
+  border-color: #4a90d9;
+  background: #eef5fc;
+}
+
+.choice-btn:disabled {
+  cursor: default;
+}
+
+.choice-btn.correct {
+  border-color: #2ecc71;
+  background: #e8f9ee;
+  color: #1e8449;
+  font-weight: bold;
+}
+
+.choice-btn.incorrect {
+  border-color: #e74c3c;
+  background: #fdecea;
+  color: #c0392b;
+  font-weight: bold;
+}
+
+.feedback {
+  min-height: 1.4em;
+  margin: 16px 0 4px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.feedback.correct {
+  color: #1e8449;
+}
+
+.feedback.incorrect {
+  color: #c0392b;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fff;
+  background: #4a90d9;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn:hover {
+  background: #3a7bc0;
+}
+
+.result-title {
+  text-align: center;
+  color: #2c3e50;
+}
+
+.score-text {
+  text-align: center;
+  font-size: 1.3rem;
+  margin: 20px 0 8px;
+}
